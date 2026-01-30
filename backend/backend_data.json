@@ -1,0 +1,468 @@
+{
+  "_seeded": true,
+  "_seededAt": "2026-01-21T01:09:50Z",
+  "cases": [
+    {
+      "id": "0f919274332549f2969381cb17b84d25",
+      "caseNumber": "2024-001",
+      "title": "甲公司技术服务合同纠纷",
+      "client": "甲公司",
+      "type": "合同纠纷",
+      "status": "in-progress",
+      "priority": "high",
+      "lawyer": "张律师",
+      "createdAt": "2024-01-10",
+      "updatedAt": "2024-01-18",
+      "deadline": "2024-02-15",
+      "amount": "100万元",
+      "description": "因技术服务协议履行问题产生纠纷，对方拖欠服务费用。",
+      "progress": 65
+    },
+    {
+      "id": "3291966bb2534aa99ba310e0c4de513d",
+      "caseNumber": "2024-002",
+      "title": "XX公司劳动争议仲裁",
+      "client": "XX公司",
+      "type": "劳动争议",
+      "status": "waiting",
+      "priority": "medium",
+      "lawyer": "李律师",
+      "createdAt": "2024-01-12",
+      "updatedAt": "2024-01-17",
+      "deadline": "2024-01-25",
+      "amount": "8万元",
+      "description": "员工主张加班费及经济补偿金，已提交仲裁申请。",
+      "progress": 40
+    },
+    {
+      "id": "2520bd1020524ed2b5b5f55ad2528f4d",
+      "caseNumber": "2024-003",
+      "title": "YY科技知识产权侵权案",
+      "client": "YY科技",
+      "type": "知识产权",
+      "status": "in-progress",
+      "priority": "urgent",
+      "lawyer": "王律师",
+      "createdAt": "2024-01-05",
+      "updatedAt": "2024-01-18",
+      "deadline": "2024-01-22",
+      "amount": "200万元",
+      "description": "竞争对手侵犯我方专利，已立案，准备开庭。",
+      "progress": 80
+    },
+    {
+      "id": "1c49b5549ec340f4a3a0722eb6093c16",
+      "caseNumber": "2024-004",
+      "title": "ZZ贸易货款追讨",
+      "client": "ZZ贸易",
+      "type": "合同纠纷",
+      "status": "pending",
+      "priority": "low",
+      "lawyer": "陈律师",
+      "createdAt": "2024-01-15",
+      "updatedAt": "2024-01-15",
+      "amount": "30万元",
+      "description": "客户拖欠货款，准备发律师函。",
+      "progress": 10
+    }
+  ],
+  "activitiesByCase": {
+    "0f919274332549f2969381cb17b84d25": [
+      {
+        "id": "ae344d7cdd544fd499102b40478cfe57",
+        "type": "comment",
+        "user": "张律师",
+        "content": "已与客户沟通，确认诉讼方案",
+        "time": "2小时前"
+      },
+      {
+        "id": "c1a4f92f133b42c5a36c7f4ce4b1e82b",
+        "type": "file",
+        "user": "李助理",
+        "content": "上传证据材料 3 份",
+        "time": "5小时前"
+      },
+      {
+        "id": "7c5798889726443ba849a3c2abe532ff",
+        "type": "status",
+        "user": "系统",
+        "content": "案件状态更新为\"进行中\"",
+        "time": "昨天"
+      },
+      {
+        "id": "4a48d03dbe29448eb7631a0b3615b3fe",
+        "type": "milestone",
+        "user": "张律师",
+        "content": "完成起诉状撰写",
+        "time": "2天前"
+      }
+    ],
+    "3291966bb2534aa99ba310e0c4de513d": [
+      {
+        "id": "57e93aed2a5d47ba970c7e2d3bbb55cd",
+        "type": "comment",
+        "user": "张律师",
+        "content": "已与客户沟通，确认诉讼方案",
+        "time": "2小时前"
+      },
+      {
+        "id": "5cd120d2a4354458800d3bd1a0185dc7",
+        "type": "file",
+        "user": "李助理",
+        "content": "上传证据材料 3 份",
+        "time": "5小时前"
+      },
+      {
+        "id": "013a8b1211574df5b6884d25d9712c5d",
+        "type": "status",
+        "user": "系统",
+        "content": "案件状态更新为\"进行中\"",
+        "time": "昨天"
+      },
+      {
+        "id": "6be8a225fc244a53b776c87ef9289d40",
+        "type": "milestone",
+        "user": "张律师",
+        "content": "完成起诉状撰写",
+        "time": "2天前"
+      }
+    ],
+    "2520bd1020524ed2b5b5f55ad2528f4d": [
+      {
+        "id": "01f4fbfe54b74b62885ec9a173e51a69",
+        "type": "comment",
+        "user": "张律师",
+        "content": "已与客户沟通，确认诉讼方案",
+        "time": "2小时前"
+      },
+      {
+        "id": "25eea8874bbd4334b8eaa2dd8257484c",
+        "type": "file",
+        "user": "李助理",
+        "content": "上传证据材料 3 份",
+        "time": "5小时前"
+      },
+      {
+        "id": "7a9f222141cd4f3682d23c9d22d3f57a",
+        "type": "status",
+        "user": "系统",
+        "content": "案件状态更新为\"进行中\"",
+        "time": "昨天"
+      },
+      {
+        "id": "f2edf866aabe49d49248e31cb0781f2a",
+        "type": "milestone",
+        "user": "张律师",
+        "content": "完成起诉状撰写",
+        "time": "2天前"
+      }
+    ],
+    "1c49b5549ec340f4a3a0722eb6093c16": [
+      {
+        "id": "8ff91f1771d446e6b57370817bf52c93",
+        "type": "comment",
+        "user": "张律师",
+        "content": "已与客户沟通，确认诉讼方案",
+        "time": "2小时前"
+      },
+      {
+        "id": "1405376d309e487087e2d079e9c7ccc8",
+        "type": "file",
+        "user": "李助理",
+        "content": "上传证据材料 3 份",
+        "time": "5小时前"
+      },
+      {
+        "id": "cb0ddbafffc744ea812984c9838b2a12",
+        "type": "status",
+        "user": "系统",
+        "content": "案件状态更新为\"进行中\"",
+        "time": "昨天"
+      },
+      {
+        "id": "00b98220ef0743e58a366fa2faef1007",
+        "type": "milestone",
+        "user": "张律师",
+        "content": "完成起诉状撰写",
+        "time": "2天前"
+      }
+    ]
+  },
+  "documentsByCase": {
+    "0f919274332549f2969381cb17b84d25": [
+      {
+        "id": "15f4472cf77a45169b2a8dd3a09e90bb",
+        "name": "起诉状.docx",
+        "type": "法律文书",
+        "size": "125 KB",
+        "date": "2024-01-18"
+      },
+      {
+        "id": "7284d3a12b2c42719125791254cdabe6",
+        "name": "证据清单.xlsx",
+        "type": "证据材料",
+        "size": "89 KB",
+        "date": "2024-01-17"
+      },
+      {
+        "id": "d8de7da2994b49eaa1a24e223c199da5",
+        "name": "合同扫描件.pdf",
+        "type": "证据材料",
+        "size": "2.3 MB",
+        "date": "2024-01-15"
+      }
+    ],
+    "3291966bb2534aa99ba310e0c4de513d": [
+      {
+        "id": "d419e3dc4fb14e2ba792b2e2995fae44",
+        "name": "起诉状.docx",
+        "type": "法律文书",
+        "size": "125 KB",
+        "date": "2024-01-18"
+      },
+      {
+        "id": "1e3491a08abc453ebfcfe927fc2c2da2",
+        "name": "证据清单.xlsx",
+        "type": "证据材料",
+        "size": "89 KB",
+        "date": "2024-01-17"
+      },
+      {
+        "id": "bb4d6a5bd1b44577a213b24cfb72881d",
+        "name": "合同扫描件.pdf",
+        "type": "证据材料",
+        "size": "2.3 MB",
+        "date": "2024-01-15"
+      }
+    ],
+    "2520bd1020524ed2b5b5f55ad2528f4d": [
+      {
+        "id": "ccdd95e72d604bb89c7f922d768b260f",
+        "name": "起诉状.docx",
+        "type": "法律文书",
+        "size": "125 KB",
+        "date": "2024-01-18"
+      },
+      {
+        "id": "d5ee49c0171b49108fd30c6d1c0e1840",
+        "name": "证据清单.xlsx",
+        "type": "证据材料",
+        "size": "89 KB",
+        "date": "2024-01-17"
+      },
+      {
+        "id": "68846b259b2e4c7ab4ef83922763d7a5",
+        "name": "合同扫描件.pdf",
+        "type": "证据材料",
+        "size": "2.3 MB",
+        "date": "2024-01-15"
+      }
+    ],
+    "1c49b5549ec340f4a3a0722eb6093c16": [
+      {
+        "id": "8da0a0a522dd411690dd4ee49de6a71b",
+        "name": "起诉状.docx",
+        "type": "法律文书",
+        "size": "125 KB",
+        "date": "2024-01-18"
+      },
+      {
+        "id": "2ea9bdb7583245c6bf7e8999f0bd054f",
+        "name": "证据清单.xlsx",
+        "type": "证据材料",
+        "size": "89 KB",
+        "date": "2024-01-17"
+      },
+      {
+        "id": "45a489dd7db44422965359ddfea95b37",
+        "name": "合同扫描件.pdf",
+        "type": "证据材料",
+        "size": "2.3 MB",
+        "date": "2024-01-15"
+      }
+    ]
+  },
+  "templates": [
+    {
+      "id": "tpl-1",
+      "name": "律师函模板",
+      "category": "催告函件",
+      "description": "用于债务催收、合同履行催告等场景",
+      "downloads": 1245,
+      "rating": 4.8,
+      "tags": [
+        "合同",
+        "催告"
+      ]
+    },
+    {
+      "id": "tpl-2",
+      "name": "技术服务合同",
+      "category": "合同协议",
+      "description": "软件开发、技术咨询等服务合同模板",
+      "downloads": 892,
+      "rating": 4.9,
+      "tags": [
+        "合同",
+        "技术"
+      ]
+    },
+    {
+      "id": "tpl-3",
+      "name": "民事起诉状",
+      "category": "诉讼文书",
+      "description": "民事诉讼起诉状标准模板",
+      "downloads": 2103,
+      "rating": 4.7,
+      "tags": [
+        "诉讼",
+        "民事"
+      ]
+    },
+    {
+      "id": "tpl-4",
+      "name": "劳动合同",
+      "category": "合同协议",
+      "description": "符合劳动法规定的标准劳动合同",
+      "downloads": 1567,
+      "rating": 4.6,
+      "tags": [
+        "劳动",
+        "合同"
+      ]
+    },
+    {
+      "id": "tpl-5",
+      "name": "保密协议",
+      "category": "合同协议",
+      "description": "员工/合作方保密协议模板",
+      "downloads": 978,
+      "rating": 4.5,
+      "tags": [
+        "保密",
+        "合同"
+      ]
+    },
+    {
+      "id": "tpl-6",
+      "name": "股权转让协议",
+      "category": "合同协议",
+      "description": "公司股权转让标准协议模板",
+      "downloads": 654,
+      "rating": 4.8,
+      "tags": [
+        "股权",
+        "公司"
+      ]
+    }
+  ],
+  "myDocuments": [
+    {
+      "id": "4d2c36cf43ee4994b15e56b5bb8972ce",
+      "name": "甲公司技术服务合同.docx",
+      "folder": "合同协议",
+      "size": "125 KB",
+      "date": "2024-01-18",
+      "type": "docx"
+    },
+    {
+      "id": "e8f47d5afc8e4565abeb98e6071dbdca",
+      "name": "XX公司律师函.pdf",
+      "folder": "催告函件",
+      "size": "89 KB",
+      "date": "2024-01-17",
+      "type": "pdf"
+    },
+    {
+      "id": "0302a9639a38471980bfbe276ea01f71",
+      "name": "YY科技起诉状.docx",
+      "folder": "诉讼文书",
+      "size": "156 KB",
+      "date": "2024-01-15",
+      "type": "docx"
+    },
+    {
+      "id": "ec36c6c21b404e8bb1c8a9144cea5b2c",
+      "name": "保密协议模板.docx",
+      "folder": "合同协议",
+      "size": "98 KB",
+      "date": "2024-01-12",
+      "type": "docx"
+    }
+  ],
+  "knowledge": [
+    {
+      "id": "kb-1",
+      "title": "律师函的基本构成要件",
+      "category": "文书写作",
+      "summary": "包括：收件人信息、委托人身份、事实陈述、法律依据、主张要求、落款等。",
+      "tags": [
+        "律师函",
+        "基础"
+      ]
+    },
+    {
+      "id": "kb-2",
+      "title": "《民法典》第509条详解",
+      "category": "法律法规",
+      "summary": "当事人应当按照约定全面履行自己的义务。合同履行的核心原则。",
+      "tags": [
+        "民法典",
+        "合同"
+      ]
+    },
+    {
+      "id": "kb-3",
+      "title": "违约金主张的实务要点",
+      "category": "实务技巧",
+      "summary": "违约金的约定方式、计算方法、调整标准及相关判例分析。",
+      "tags": [
+        "违约",
+        "实务"
+      ]
+    }
+  ],
+  "notifications": [
+    {
+      "id": "19b384c003cb496a8901ac4dcc7a0db3",
+      "type": "urgent",
+      "title": "案件开庭提醒",
+      "message": "案件 2024-003 将于明日上午9:00开庭",
+      "time": "5分钟前",
+      "read": false
+    },
+    {
+      "id": "d203aa6a48d34fdcb766a0d9f53c86b1",
+      "type": "info",
+      "title": "文档审核完成",
+      "message": "AI 已完成\"甲公司合同\"的审核，发现3处风险点",
+      "time": "1小时前",
+      "read": false
+    },
+    {
+      "id": "e46694c8381d45da96dfa5f5f50721da",
+      "type": "warning",
+      "title": "截止日期临近",
+      "message": "案件 2024-001 将于3天后到期",
+      "time": "3小时前",
+      "read": false
+    },
+    {
+      "id": "76c3cd22612a41c796199328fced0d96",
+      "type": "success",
+      "title": "客户回复",
+      "message": "甲公司已确认诉讼方案",
+      "time": "昨天",
+      "read": true
+    },
+    {
+      "id": "72c775d207fe4bfc89034d2572ad7995",
+      "type": "info",
+      "title": "系统更新",
+      "message": "AI 法务系统已升级到 v2.1",
+      "time": "2天前",
+      "read": true
+    }
+  ],
+  "audit": []
+}

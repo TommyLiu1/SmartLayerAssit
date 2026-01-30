@@ -1,0 +1,4 @@
+2026-01-21 14:57:16.354 | WARNING  | f789c7b9 | app.core.logging:log_performance:181 | [PERF] POST /api/ai/chat 耗时 27954.28ms
+2026-01-21 14:58:12.228 | WARNING  | d0427117 | app.core.logging:log_performance:181 | [PERF] POST /api/ai/chat 耗时 2304.76ms
+2026-01-21 14:58:41.831 | WARNING  | 57b4acca | app.core.logging:log_performance:181 | [PERF] POST /api/ai/chat 耗时 10180.75ms
+2026-01-21 15:58:07.841 | WARNING  | 42cbc44c | app.core.logging:log_performance:181 | [PERF] POST /api/ai/chat 耗时 8702.05ms

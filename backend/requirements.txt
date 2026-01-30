@@ -1,0 +1,31 @@
+fastapi==0.115.6
+uvicorn[standard]==0.27.1
+pydantic==2.10.6
+pydantic-settings==2.7.1
+python-multipart==0.0.9
+aiofiles==24.1.0
+orjson==3.10.15
+httpx==0.27.2
+neo4j==5.20.0
+openai==1.59.6
+
+# Logging & Monitoring
+loguru==0.7.2
+
+# API Rate Limiting
+slowapi==0.1.9
+
+# JWT Authentication
+PyJWT==2.8.0
+passlib==1.7.4
+bcrypt==4.0.1
+python-jose[cryptography]==3.3.0
+
+# MySQL Database
+SQLAlchemy==2.0.36
+pymysql==1.1.1
+cryptography==44.0.0
+
+# Optional (best-effort) integrations:
+# camel-ai (if you want real Camel AI agents; otherwise backend will fall back to deterministic mock)
+# camel-ai

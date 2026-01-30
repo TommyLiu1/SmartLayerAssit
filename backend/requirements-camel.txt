@@ -1,0 +1,11 @@
+# 可选：启用 CAMEL ChatAgent（参考官方教程）
+# https://docs.camel-ai.org/cookbooks/basic_concepts/create_your_first_agent
+#
+# 注意：
+# - CAMEL 依赖 tiktoken（在 Windows + Python 3.13 上可能需要 Rust 编译器）
+# - 建议使用 Python 3.11/3.12 的虚拟环境安装本文件
+
+
+camel-ai==0.2.82
+httpx>=0.28.0,<1
+openai>=1.86.0,<2
